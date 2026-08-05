@@ -319,8 +319,8 @@
             ]
         },
         {
-            "question": "Какие из следующих предложений **верны**? (Выберите **два** ответа)\n\n```\nnums = [1, 2, 3]\nvals = nums[-1:-2]\n```",
-            "answerType": "multiChoice",
+            "question": "Какое из следующих предложений **верно**?\n\n```\nnums = [1, 2, 3]\nvals = nums[-1:-2]\n```",
+            "answerType": "singleChoice",
             "answers": [
                 {
                     "answer": "`nums` длиннее чем `vals`",
