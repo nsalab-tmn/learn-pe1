@@ -215,7 +215,7 @@ print(t1, t2, t3)
 
 ```python
 dictionary = {"cat": "chat", "dog": "chien", "horse": "cheval"}
-phone_numbers = {'boss': 5551234567, 'Suzy': 22657854310}
+phone_numbers = {'boss': 5551234567, 'Suzy': 5557654321}
 empty_dictionary = {}
 
 print(dictionary)
@@ -320,7 +320,7 @@ dictionary = {
 
 # Пример 2:
 phone_numbers = {'boss': 5551234567,
-                 'Suzy': 22657854310
+                 'Suzy': 5557654321
                  }
 
 ```  
@@ -345,8 +345,8 @@ phone_numbers = {'boss': 5551234567,
 ```python
 dictionary = {"cat": "chat", "dog": "chien", "horse": "cheval"}
 
-for key in [!mark!]dictionary.keys()[!mark!]:
-    print(key, "->", dictionary[key]
+for key in [!mark!]dictionary.keys()[!/mark!]:
+    print(key, "->", dictionary[key])
 
 ```  
 
