@@ -55,8 +55,8 @@
             ]
         },
         {
-            "question": "Какие из следующих утверждений о коде являются **верными**? (Выберите **два** ответа)\n\n```\nnums = [1, 2, 3]\nvals = nums\n\n```\n",
-            "answerType": "multiChoice",
+            "question": "Какое из следующих утверждений о коде является **верным**?\n\n```\nnums = [1, 2, 3]\nvals = nums\n\n```\n",
+            "answerType": "singleChoice",
             "answers": [
                 {
                     "answer": "`nums` и `vals` - разные имена одного и того же списка",
@@ -64,7 +64,7 @@
                 },
                 {
                     "answer": "`nums`больше чем `vals`",
-                    "correct": true
+                    "correct": false
                 },
                 {
                     "answer": "`vals` больше чем `nums`",
@@ -500,7 +500,7 @@
         },
         {
             "question": "Какая из следующих строк **правильно** вызывает функцию, определенную ниже?   (Выберите **два** ответа)\n\n```\ndef fun(a, b, c=0):\n    # Тело функции.\n\n```\n",
-            "answerType": "singleChoice",
+            "answerType": "multiChoice",
             "answers": [
                 {
                     "answer": "`fun(b=1)`",
