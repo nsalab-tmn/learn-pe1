@@ -278,7 +278,7 @@ print(my_list)
 
     ```python
     my_list = [1, None, True, "I am a string", 256, 0]
-    print (my_list [3]) # outputs: O am a string
+    print (my_list [3]) # outputs: I am a string
     print (my_list [-1]) # outputs: 0
     
     my_list [1] = '?'

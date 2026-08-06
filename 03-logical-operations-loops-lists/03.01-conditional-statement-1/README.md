@@ -166,7 +166,7 @@ black_sheep[!mark!] > [! / mark!] white_sheep  # Больше чем
 Если мы хотим узнать, нужно ли носить теплую шапку, мы задаем следующий вопрос:
 
 ```python
-centigrade_outside[!mark!]≥[! / mark!] 0.0  # Больше или равно 0.0
+centigrade_outside[!mark!]>=[! / mark!] 0.0  # Больше или равно 0.0
 ```  
 
 ## Операторы сравнения: меньше или равно
@@ -178,7 +178,7 @@ centigrade_outside[!mark!]≥[! / mark!] 0.0  # Больше или равно 0
 
 ```python
 current_velocity_mph[!mark!] < [! / mark!] 85  # Меньше чем
-current_velocity_mph[!mark!]≤[! / mark!] 85  # Меньше или равно
+current_velocity_mph[!mark!]<=[! / mark!] 85  # Меньше или равно
 ```  
 
 Мы собираемся проверить, есть ли риск быть оштрафованным дорожной полицией (первый вопрос строгий, второй - нет).
