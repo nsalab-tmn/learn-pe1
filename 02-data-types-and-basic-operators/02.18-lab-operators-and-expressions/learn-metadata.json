@@ -2,13 +2,12 @@
     "title": "Лабораторная работа: Операторы и выражения. Часть 2",
     "materialType": "lab",
     "shortName": "pe1-lab11",
-    "deploy": { "$ref": "./deploy-vkcs" },    
+    "deploy": {
+        "$ref": "./deploy-vkcs"
+    },
     "description": "**Цель лабораторной работы**: отработать навыки использования чисел, операторов и арифметических операций в Python, и использовать возможности форматирования функции `print()`",
     "text": {
         "$ref": "./README.md"
-    },
-    "assets": {
-        "$ref": "./assets"
     },
     "duration": "PT0H20M",
     "difficulty": 2,

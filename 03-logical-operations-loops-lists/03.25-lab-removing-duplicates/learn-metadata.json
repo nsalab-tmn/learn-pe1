@@ -2,13 +2,12 @@
     "title": "Лабораторная работа: Удаление дубликатов",
     "materialType": "lab",
     "shortName": "pe1-lab25",
-    "deploy": { "$ref": "./deploy" },
+    "deploy": {
+        "$ref": "./deploy"
+    },
     "description": "",
     "text": {
         "$ref": "./README.md"
-    },
-    "assets": {
-        "$ref": "./assets"
     },
     "duration": "PT0H3M",
     "difficulty": 1,

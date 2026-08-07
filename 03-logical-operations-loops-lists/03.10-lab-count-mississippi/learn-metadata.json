@@ -2,13 +2,12 @@
     "title": "Лабораторная работа: Счет Миссисипи",
     "materialType": "lab",
     "shortName": "pe1-lab17",
-    "deploy": { "$ref": "./deploy" },
+    "deploy": {
+        "$ref": "./deploy"
+    },
     "description": "",
     "text": {
         "$ref": "./README.md"
-    },
-    "assets": {
-        "$ref": "./assets"
     },
     "duration": "PT0H5M",
     "difficulty": 1,

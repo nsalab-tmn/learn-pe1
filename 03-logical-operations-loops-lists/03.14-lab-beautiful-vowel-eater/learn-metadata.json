@@ -2,13 +2,12 @@
     "title": "Лабораторная работа: Красивый пожиратель гласных",
     "materialType": "lab",
     "shortName": "pe1-lab20",
-    "deploy": { "$ref": "./deploy" },
+    "deploy": {
+        "$ref": "./deploy"
+    },
     "description": "",
     "text": {
         "$ref": "./README.md"
-    },
-    "assets": {
-        "$ref": "./assets"
     },
     "duration": "PT0H4M",
     "difficulty": 1,

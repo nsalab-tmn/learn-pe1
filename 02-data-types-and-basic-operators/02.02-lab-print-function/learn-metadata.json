@@ -3,12 +3,11 @@
     "shortName": "pe1-lab01",
     "materialType": "lab",
     "description": "**Цель лабораторной работы**: ознакомиться с функцией `print()` и ее возможностями форматирования",
-    "deploy": { "$ref": "./deploy-vkcs" },
+    "deploy": {
+        "$ref": "./deploy-vkcs"
+    },
     "text": {
         "$ref": "./README.md"
-    },
-    "assets": {
-        "$ref": "./assets"
     },
     "duration": "PT0H10M",
     "difficulty": 1,

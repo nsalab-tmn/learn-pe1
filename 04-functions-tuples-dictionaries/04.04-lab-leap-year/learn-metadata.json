@@ -2,13 +2,12 @@
     "title": "Лабораторная работа: Високосный год",
     "materialType": "lab",
     "shortName": "pe1-lab26",
-    "deploy": { "$ref": "./deploy" },
+    "deploy": {
+        "$ref": "./deploy"
+    },
     "description": "",
     "text": {
         "$ref": "./README.md"
-    },
-    "assets": {
-        "$ref": "./assets"
     },
     "duration": "PT0H15M",
     "difficulty": 3,
