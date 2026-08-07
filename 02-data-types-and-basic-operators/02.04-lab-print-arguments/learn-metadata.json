@@ -3,14 +3,17 @@
     "shortName": "pe1-lab02",
     "materialType": "lab",
     "description": "**Цель лабораторной работы**: ознакомиться с функцией `print()` и ее возможностями форматирования, используя именованные аргументы",
-    "deploy": { "$ref": "./deploy-vkcs" },
-    "assessment": { "$ref": "./assessment.json" },
-    "testcase": { "$ref": "./assessment/testcases.d" },
+    "deploy": {
+        "$ref": "./deploy-vkcs"
+    },
+    "assessment": {
+        "$ref": "./assessment.json"
+    },
+    "testcase": {
+        "$ref": "./assessment/testcases.d"
+    },
     "text": {
         "$ref": "./README.md"
-    },
-    "assets": {
-        "$ref": "./assets"
     },
     "duration": "PT0H10M",
     "difficulty": 1,

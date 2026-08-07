@@ -2,13 +2,12 @@
     "title": "Лабораторная работа: Литералы Python - строки",
     "materialType": "lab",
     "shortName": "pe1-lab04",
-    "deploy": { "$ref": "./deploy-vkcs" },    
+    "deploy": {
+        "$ref": "./deploy-vkcs"
+    },
     "description": "**Цель лабораторной работы**: ознакомиться с функцией `print()` и ее возможностями форматирования, используя символы новой строки и escape-символы",
     "text": {
         "$ref": "./README.md"
-    },
-    "assets": {
-        "$ref": "./assets"
     },
     "duration": "PT0H10M",
     "difficulty": 2,

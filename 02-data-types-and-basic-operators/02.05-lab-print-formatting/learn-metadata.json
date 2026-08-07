@@ -2,13 +2,12 @@
     "title": "Лабораторная работа: Форматирование вывода",
     "materialType": "lab",
     "shortName": "pe1-lab03",
-    "deploy": { "$ref": "./deploy-vkcs" },    
+    "deploy": {
+        "$ref": "./deploy-vkcs"
+    },
     "description": "**Цель лабораторной работы**: ознакомиться с функцией `print()` и ее возможностями форматирования, экспериментируя с синтаксисом кода Python",
     "text": {
         "$ref": "./README.md"
-    },
-    "assets": {
-        "$ref": "./assets"
     },
     "duration": "PT0H15M",
     "difficulty": 2,

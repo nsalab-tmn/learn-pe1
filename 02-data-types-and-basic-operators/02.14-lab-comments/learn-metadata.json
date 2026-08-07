@@ -2,13 +2,12 @@
     "title": "Лабораторная работа: Комментарии",
     "materialType": "lab",
     "shortName": "pe1-lab08",
-    "deploy": { "$ref": "./deploy-vkcs" },    
+    "deploy": {
+        "$ref": "./deploy-vkcs"
+    },
     "description": "**Цель лабораторной работы**: ознакомиться с концепцией комментариев в Python",
     "text": {
         "$ref": "./README.md"
-    },
-    "assets": {
-        "$ref": "./assets"
     },
     "duration": "PT0H5M",
     "difficulty": 1,
