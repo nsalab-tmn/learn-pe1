@@ -6,12 +6,6 @@
     "deploy": {
         "$ref": "./deploy-vkcs"
     },
-    "assessment": {
-        "$ref": "./assessment.json"
-    },
-    "testcase": {
-        "$ref": "./assessment/testcases.d"
-    },
     "text": {
         "$ref": "./README.md"
     },
